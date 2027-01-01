@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6836180758041844862
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3796542288248688389}
+  - component: {fileID: 633172033086346711}
+  m_Layer: 0
+  m_Name: PF_AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3796542288248688389
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6836180758041844862}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &633172033086346711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6836180758041844862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ae70bfafba47344b7c97dd093691de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkyRoadsRacer.Core.AudioManager
+  musicSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  menuMusic: {fileID: 8300000, guid: 822233797d060714ab42ca579ef08a07, type: 3}
+  raceMusic: {fileID: 8300000, guid: 75b7fc999d4940445b5aa4cdcaa4d5e1, type: 3}
+  powerUpClip: {fileID: 8300000, guid: d2bf2e89c7844ce4eb5a105414dafd40, type: 3}
+  nitroClip: {fileID: 8300000, guid: 0dc378f9cb9ce1d42968432dc3d64ddf, type: 3}
+  shieldClip: {fileID: 8300000, guid: 748036a9701419b44a02055acd443b1a, type: 3}
+  jumpClip: {fileID: 8300000, guid: 7c66dc7d413e2a44583bb4ea2be3c673, type: 3}
+  collisionClip: {fileID: 8300000, guid: 74d0862c49d76ff42ae1e083f9f1f2c3, type: 3}
+  checkpointClip: {fileID: 8300000, guid: 152fc91384eb58a4cb4472322b20e6c4, type: 3}
+  respawnClip: {fileID: 8300000, guid: 369e99981026d424a87e92bc13d9290b, type: 3}
+  countdownClip: {fileID: 8300000, guid: 774e81002c0e6714f908aef650892791, type: 3}
+  goClip: {fileID: 8300000, guid: 5c548046f4eae6e478dd6026e9f7f204, type: 3}
+  trapClip: {fileID: 8300000, guid: 8674233a6aeb97e409678837c75dc79f, type: 3}
+  winClip: {fileID: 8300000, guid: 7fd8163185004144795d6539d1a5f7c9, type: 3}
+  uiClickClip: {fileID: 8300000, guid: 04275fcaca98a93439c99e9d8f1691c8, type: 3}
+  playMenuMusicOnStart: 0
